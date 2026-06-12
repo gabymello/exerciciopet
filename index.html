@@ -1,0 +1,266 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetLux - Banho e Tosa Premium</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="logo">🐾 PetLux</div>
+
+        <nav id="menu">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#agendamento">Agendamento</a>
+        </nav>
+
+        <button id="menu-btn">☰</button>
+    </header>
+
+    <!-- HERO -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-text">
+            <h1>O melhor cuidado para seu pet.</h1>
+
+            <p>
+                Banho e Tosa Premium com profissionais especializados,
+                ambiente seguro e atendimento de alto padrão.
+            </p>
+
+            <a href="#agendamento" class="btn-neon">
+                Agendar Agora
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=800" alt="Pet">
+        </div>
+
+    </section>
+
+    <!-- BENEFÍCIOS -->
+
+    <section id="beneficios" class="beneficios">
+
+        <h2>Por que escolher a PetLux?</h2>
+
+        <div class="beneficios-grid">
+
+            <div class="beneficio">
+                🛁
+                <h3>Higiene Completa</h3>
+                <p>Produtos premium e antialérgicos.</p>
+            </div>
+
+            <div class="beneficio">
+                🐶
+                <h3>Profissionais Especializados</h3>
+                <p>Equipe treinada para todas as raças.</p>
+            </div>
+
+            <div class="beneficio">
+                ❤️
+                <h3>Cuidado e Segurança</h3>
+                <p>Monitoramento durante todo o atendimento.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SERVIÇOS -->
+
+    <section id="servicos" class="servicos">
+
+        <h2>Nossos Serviços</h2>
+
+        <div class="cards">
+
+            <div class="card destaque">
+
+                <span class="selo">
+                    MAIS VENDIDO
+                </span>
+
+                <h3>Banho e Tosa Higiênica</h3>
+
+                <p>Duração: 1h30</p>
+
+                <p>
+                    Serviço completo com banho,
+                    secagem e tosa especializada.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Banho Premium</h3>
+
+                <p>Duração: 1h</p>
+
+                <p>
+                    Banho completo com produtos
+                    premium e hidratação.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Hidratação Especial</h3>
+
+                <p>Duração: 45min</p>
+
+                <p>
+                    Tratamento para pelos mais
+                    macios e saudáveis.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="galeria">
+
+        <h2>Pets Felizes</h2>
+
+        <div class="galeria-grid">
+
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=500" alt="">
+            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=500" alt="">
+            <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?w=500" alt="">
+            <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- DEPOIMENTOS -->
+
+    <section id="depoimentos" class="depoimentos">
+
+        <h2>O que nossos clientes dizem</h2>
+
+        <div class="depoimentos-grid">
+
+            <div class="depoimento">
+                ⭐⭐⭐⭐⭐
+                <p>
+                    "Atendimento incrível,
+                    meu cachorro saiu lindo!"
+                </p>
+            </div>
+
+            <div class="depoimento">
+                ⭐⭐⭐⭐⭐
+                <p>
+                    "Melhor banho e tosa da região."
+                </p>
+            </div>
+
+            <div class="depoimento">
+                ⭐⭐⭐⭐⭐
+                <p>
+                    "Equipe muito cuidadosa e profissional."
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AGENDAMENTO -->
+
+    <section id="agendamento" class="agendamento">
+
+        <h2>Agende um Horário</h2>
+
+        <form id="formContato">
+
+            <input
+                type="text"
+                placeholder="Nome"
+                required
+            >
+
+            <input
+                type="tel"
+                id="telefone"
+                placeholder="Telefone"
+                required
+            >
+
+            <input
+                type="date"
+                id="data"
+                required
+            >
+
+            <select required>
+                <option value="">
+                    Escolha o serviço
+                </option>
+
+                <option>
+                    Banho Premium
+                </option>
+
+                <option>
+                    Banho e Tosa Higiênica
+                </option>
+
+                <option>
+                    Hidratação Especial
+                </option>
+
+            </select>
+
+            <button class="btn-neon">
+                Agendar
+            </button>
+
+        </form>
+
+        <p id="mensagem"></p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>PetLux</h3>
+
+        <p>📞 (51) 99999-9999</p>
+
+        <p>📍 Taquara - RS</p>
+
+        <p>
+            Instagram | Facebook | WhatsApp
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
